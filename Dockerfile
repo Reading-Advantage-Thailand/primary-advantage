@@ -19,7 +19,7 @@ WORKDIR /app
 COPY . .
 
 # Set environment variables for build
-ARG BETTER_AUTH_SECRET="9Lqgbu9RKImLlxBVoppjLdZjsSZaCugvGc7DYTeTei0="
+ARG BETTER_AUTH_SECRET="dummy-build-only-secret-not-for-prod"
 ARG BETTER_AUTH_URL="http://localhost:3000"
 
 ENV DATABASE_URL="postgresql://dummy:dummy@localhost:5432/mydb"
